@@ -4,3 +4,4 @@ dev.sh
 run.sh
 */venv
 server/flask_session
+.env

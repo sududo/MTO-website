@@ -11,7 +11,7 @@ SERVER_DIR = pth.dirname(pth.realpath(__file__))
 INDEX_DIR = pth.join(pth.dirname(pth.dirname(pth.realpath(__file__))), "client/")
 MENUPAGE_DIR = pth.join(INDEX_DIR, "menupage/")
 
-load_dotenv()
+load_dotenv(dotenv_path=pth.join(SERVER_DIR, ".env"))
 
 app = Flask(__name__)
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(minutes=15)
