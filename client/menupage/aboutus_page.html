@@ -12,40 +12,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
 </head>
 <body>
-    
-    <h1>About Us</h1>
-    <div class="container">
-    <div class="panel" onmouseover="mouseOver(this)" onmouseout="mouseOut(this)">
-        <h2>Malick:</h2>
-        <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
-    </div>
-    <div class="panel" onmouseover="mouseOver(this)" onmouseout="mouseOut(this)">
-        <h2>Tymoteusz:</h2>
-        <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
-    </div>
-    <div class="panel" onmouseover="mouseOver(this)" onmouseout="mouseOut(this)">
-        <h2>Oskar:</h2>
-        <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
-    </div>
-    </div>
-    <script>
-    function mouseOver(obj){  
-        for(let index = 0; index < obj.children.length; index++) {
-          const element = obj.children[index];
-          if(element.className == "desc" || element.className == "descHide"){
-              element.className = "descApear"
-          }
-        }
-    }
-    
-    function mouseOut(obj){
-        for(let index = 0; index < obj.children.length; index++) {
-          const element = obj.children[index];
-          if(element.className == "descApear"){
-            element.className = "descHide"
-          }
-        }
-    }
-    </script>
+  <script type="module" src="aboutus_page.js"></script>
+  <canvas id="star-canvas"></canvas>
+  
+  <h1>About Us</h1>
+  <div class="container">
+  <div class="panel" onmouseover="window.mouseOver(this)" onmouseout="window.mouseOut(this)">
+      <h2>Malick:</h2>
+      <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
+  </div>
+  <div class="panel" onmouseover="window.mouseOver(this)" onmouseout="window.mouseOut(this)">
+      <h2>Tymoteusz:</h2>
+      <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
+  </div>
+  <div class="panel" onmouseover="window.mouseOver(this)" onmouseout="window.mouseOut(this)">
+      <h2>Oskar:</h2>
+      <p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut</p>
+  </div>
+  </div>
+  <script>
+  </script>
 </body>
 </html>
