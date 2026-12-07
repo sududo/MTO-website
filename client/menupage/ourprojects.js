@@ -10,3 +10,24 @@ function animate(){
   g_starData.update();
   requestAnimationFrame(animate);
 }
+
+function mouseOver(obj){  
+    for(let index = 0; index < obj.children.length; index++) {
+      const element = obj.children[index];
+      if(element.className == "desc" || element.className == "descHide"){
+          element.className = "descApear"
+      }
+    }
+}
+
+function mouseOut(obj){
+    for(let index = 0; index < obj.children.length; index++) {
+      const element = obj.children[index];
+      if(element.className == "descApear"){
+        element.className = "descHide"
+      }
+    }
+}
+
+window.mouseOver = mouseOver;
+window.mouseOut = mouseOut;

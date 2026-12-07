@@ -12,12 +12,15 @@
     font-family: sans-serif;
     transition-duration: .2s;
     font-size: 18px;
+    text-decoration: none;
 }
+
 #returnButton:hover{
     background-color:#42FF49;
     border: 3px solid #42FF49;
-    color: black;   
+    color: black; 
 }
+
 #returnButton:hover #returnButtonImage{
     filter: brightness(0%);
 }
