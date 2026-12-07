@@ -5,19 +5,20 @@ import os
 import random
 from os import path as pth
 from datetime import timedelta
+from dotenv import load_dotenv
 
 SERVER_DIR = pth.dirname(pth.realpath(__file__))
 INDEX_DIR = pth.join(pth.dirname(pth.dirname(pth.realpath(__file__))), "client/")
 MENUPAGE_DIR = pth.join(INDEX_DIR, "menupage/")
+
+load_dotenv()
 
 app = Flask(__name__)
 app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(minutes=15)
 app.config['SESSION_PERMANENT'] = True
 app.config['SESSION_TYPE'] = 'cachelib'
 app.config['SESSION_CACHELIB'] = FileSystemCache(cache_dir=f'{SERVER_DIR}/flask_session', threshold=500)
-app.config['SECRET_KEY'] = os.environ.get('FLASK_SECRET_KEY', os.urandom(24).hex())
-
-
+app.config['SECRET_KEY'] = os.environ.get('FLASK_SECRET_KEY')
 
 def show_password():
     try:
