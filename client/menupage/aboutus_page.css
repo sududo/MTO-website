@@ -75,6 +75,8 @@ h1 {
   animation: textScaleInAnimation 0.1s steps(20) 0s 1 normal;
   visibility: hidden;
 }
+
+
 @keyframes textScaleOutAnimation {
   0% { transform: scaleY(0.1);visibility: visible;  }
   100% { transform: scaleY(1); }
