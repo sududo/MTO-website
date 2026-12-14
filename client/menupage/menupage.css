@@ -65,10 +65,17 @@ html, body {
 }
 
 h1 {
+  position: relative;
   text-align: center;
   white-space: nowrap;
   overflow: hidden;
   color: #66ff3f;
   font-family: "Jersey 10", sans-serif;
   font-size: 200px;
+  animation: h1Animation 2s ease-in-out 0s infinite normal none;
+  
+}
+@keyframes h1Animation {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
 }
